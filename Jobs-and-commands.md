@@ -56,4 +56,4 @@ npm run test:e2e
 
 ## More
 
-[docs/jobs.md](https://github.com/syedmuhdahmad/cursor-qa-agents/blob/main/docs/jobs.md) has more on each job, a whole reply, the browser steps, and every case of the verdict line. The README says why every test command starts with `RTK_DISABLED=1`: see [Using RTK](https://github.com/syedmuhdahmad/cursor-qa-agents/blob/main/README.md#using-rtk).
+[docs/jobs.md](https://github.com/syedmuhdahmad/cursor-qa-agents/blob/main/docs/jobs.md) has more on each job, a whole reply, the browser steps, and every case of the verdict line. [[Using RTK]] says why every test command starts with `RTK_DISABLED=1`.

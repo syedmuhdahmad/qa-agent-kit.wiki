@@ -23,6 +23,7 @@ The agent reads your application source and does not edit it. When a test fails 
 | [[The hook]] | What the hook allows and denies, and its limits |
 | [[Supported models and evaluation]] | The three model tiers, and what was run on each |
 | [[Mobile testing with Maestro]] | The three mobile jobs and what was run |
+| [[Using RTK]] | Why every test command starts with `RTK_DISABLED=1`. Only for people who use RTK. |
 | [[Roadmap and open issues]] | What is not done and not tested |
 | [[Contributing]] | Checks, style, and how a release is made |
 
