@@ -9,7 +9,6 @@ The [issue list](https://github.com/syedmuhdahmad/cursor-qa-agents/issues) is th
 | [39](https://github.com/syedmuhdahmad/cursor-qa-agents/issues/39) | Test the kit on three Cursor models: Claude Opus 5 (high), Composer 2.5 (mid), Gemini 3.8 Flash (low) |
 | [30](https://github.com/syedmuhdahmad/cursor-qa-agents/issues/30) | Testing still open after the first runs in Cursor |
 | [27](https://github.com/syedmuhdahmad/cursor-qa-agents/issues/27) | Skills and the qa role on low-tier models. The work is on `main`. No pass rate is agreed yet. |
-| [28](https://github.com/syedmuhdahmad/cursor-qa-agents/issues/28) | The "smallest fix" steps in the heal and fix flows. It closes with pull request 38. |
 
 ## Mobile
 
