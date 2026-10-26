@@ -4,7 +4,9 @@ Skip this page if you do not use RTK. Without RTK the `RTK_DISABLED=1` prefix on
 
 [RTK](https://github.com/rtk-ai/rtk) is a token-saving tool. Its Cursor hook rewrites shell commands so their output is shorter. For most commands that helps. For the test runners it hides or changes the lines the `qa` agent depends on, so every test command in the skills starts with `RTK_DISABLED=1`. RTK skips any command that starts with it. Without RTK the variable does nothing.
 
-Only test commands carry the prefix. `git`, `gh`, `grep`, `cat`, `ls`, and the rest still go through RTK.
+Only test commands carry the prefix. `git`, `gh`, `grep`, `cat`, `ls`, and the rest still go through RTK. The hook reads a few `rtk` forms, such as `rtk git` and `rtk vitest`, as the command that follows, and denies every other `rtk` command, because RTK runs any name it does not know.
+
+The sections below have the text of [docs/rtk.md](https://github.com/syedmuhdahmad/qa-agent-kit/blob/main/docs/rtk.md) in the repository, and the upstream states are as that file gives them.
 
 ## Vitest: the whole result is lost
 
@@ -46,3 +48,7 @@ exclude_commands = ["^npx vitest\\b", "^npx playwright test\\b"]
 ```
 
 This applies to every project on your machine and is not part of this repo, so keep the prefix in the skills for anyone else who uses them.
+
+## When the prefix comes off
+
+Removing the prefix once RTK ships its fixes is tracked in Jira as [SCRUM-10](https://syedmuhdahmad.atlassian.net/browse/SCRUM-10), which was GitHub issue 20. It waits on RTK, and is on the later list of the [[Roadmap and open issues]].
